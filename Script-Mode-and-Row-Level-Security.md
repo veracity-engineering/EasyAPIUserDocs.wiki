@@ -4,7 +4,7 @@
 
 In this article
 
-* [How to Start the Script Mode]()
+* [How to Start the Script Mode](https://github.com/veracity-engineering/EasyAPIUserDocs/wiki/Script-Mode-and-Row-Level-Security#how-to-start-the-script-mode)
 * [Use Request Parameter]()
 * [Define Row-level security when designing API]()
 * [Bind User and RLS group]()
