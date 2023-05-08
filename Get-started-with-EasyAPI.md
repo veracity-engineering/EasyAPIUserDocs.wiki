@@ -2,7 +2,7 @@ _### Note_
 
 _### EasyAPI is still in private preview phase._
 
-[How EasyAPI works](## How EasyAPI works)
+* [How EasyAPI works](https://github.com/veracity-engineering/EasyAPIUserDocs/wiki/Get-started-with-EasyAPI#how-easyapi-works)
 
 ***
 
