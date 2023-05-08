@@ -130,6 +130,37 @@ Now let's generate the docker image, it will take a few minutes to generate the 
 ![image](https://user-images.githubusercontent.com/12164432/236755378-6857bc59-3be1-437d-be9c-dc6fe91f62c5.png) 
 ![image](https://user-images.githubusercontent.com/12164432/236755404-e9e76ebb-ea6c-414d-9322-5466e7d740c5.png)
 
+## Publish to hosting platform
+
+Now after build image successfully, you can publish it to the hosting platform by click the '**Publish**' button.
+
+![image](https://user-images.githubusercontent.com/12164432/236755558-d3e1ae65-b0a9-4c0a-8b7f-4e62fce55c19.png)
+
+In the new pop-up window, you need to define the **API set** name and click '**Next Step**' button.
+
+The API set name should be a unique name in the system and the length of the name is limited to 18 characters (Single-Byte)
+
+![image](https://user-images.githubusercontent.com/12164432/236755622-7192629a-38b0-44e5-92f6-7e16c59f25e9.png)
+
+The next step, you will need to register necessary API and Swagger UI's app id in the Veracity identity, click the '**+ New**' button, it will take some time, and when it is succeeded, you will see the variables returned from Veracity Identity. And now you can choose '**Save & Publish**'
+
+![image](https://user-images.githubusercontent.com/12164432/236755705-a0e43b12-771f-4858-aa91-d42f7909ab8a.png)
+
+In the Published API page, you can see a new record, and the status will be updated to '**Running**' when it is deployed successfully.
+
+![image](https://user-images.githubusercontent.com/12164432/236755756-55395df7-80cf-4cfa-8132-ccb59b36e75e.png)
+
+Click the View button, you can see more details about the published API sets, and you can click the swagger UI to try out.
+
+![image](https://user-images.githubusercontent.com/12164432/236755821-c65662b3-c999-4e2f-86d2-0c83803d5c6b.png)
+
+In the bottom, you can also control the API to be stop, or start, you can also choose to use different version of code to republish this API set.
+
+Now you have you first API up and running!
+
+## Integrate with API Management
+
+This is now a manual step, please contact EasyAPI product owner or system admin to assist you in making the API sets available in API Management Portal.
 
 
 
