@@ -52,6 +52,8 @@ By click the '**+New data source**' button you can start to create the data sour
 ![image](https://user-images.githubusercontent.com/12164432/236752937-bd4bd483-1138-4553-9748-d872795ebc52.png)
 In the new pop-up window start to define the data source, choose the data source type, and click '**Next**' button
 ![image](https://user-images.githubusercontent.com/12164432/236752988-8052aef8-6025-4e76-935f-513ebbdcb962.png)
+
 In the new window, please enter the data source information, after the mandatory fields are input, click the '**Test**' button to verify the connection
 ![image](https://user-images.githubusercontent.com/12164432/236753041-364c4efa-5c7b-4b22-83fa-a306ec1d422d.png)
+
 When the validation is finished, click '**Save**' button to save the connection. This connection could be reused in multiple API endpoints in the project.
