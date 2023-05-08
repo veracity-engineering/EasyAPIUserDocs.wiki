@@ -7,7 +7,7 @@ In this article
 * [How to Start the Script Mode](https://github.com/veracity-engineering/EasyAPIUserDocs/wiki/Script-Mode-and-Row-Level-Security#how-to-start-the-script-mode)
 * [Use Request Parameter](https://github.com/veracity-engineering/EasyAPIUserDocs/wiki/Script-Mode-and-Row-Level-Security#use-request-parameter)
 * [Define Row-level security when designing API](https://github.com/veracity-engineering/EasyAPIUserDocs/wiki/Script-Mode-and-Row-Level-Security#define-row-level-security-when-designing-api)
-* [Bind User and RLS group]()
+* [Bind User and RLS group](https://github.com/veracity-engineering/EasyAPIUserDocs/wiki/Script-Mode-and-Row-Level-Security#bind-user-and-rls-group)
 
 Script Mode is valid when the data source is Azure SQL Database. Unlike the Wizard mode, Script Mode is an advanced mode, the user of script mode should have basic SQL query capability.  In the Script Mode, user can write complicated SQL Query to join different tables/views and transform/aggregate in different ways, the result could be used as the output of the API. 
 
