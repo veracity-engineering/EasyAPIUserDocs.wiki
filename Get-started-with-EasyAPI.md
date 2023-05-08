@@ -8,7 +8,7 @@ Contents:
 * [Create API Endpoints](https://github.com/veracity-engineering/EasyAPIUserDocs/wiki/Get-started-with-EasyAPI#create-api-endpoints)
 * [Generate Code and Docker IMage](https://github.com/veracity-engineering/EasyAPIUserDocs/wiki/Get-started-with-EasyAPI#generate-code-and-docker-image)
 * [Publish to hosting platform]()
-* [Integrate with API Management]()
+* [Integrate with API Management](https://github.com/veracity-engineering/EasyAPIUserDocs/wiki/Get-started-with-EasyAPI#integrate-with-api-management)
 
 ***
 
