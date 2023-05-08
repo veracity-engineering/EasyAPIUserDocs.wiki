@@ -1,6 +1,6 @@
-_### Note_
+**$\color{red}{\textsf{Note}}$**
 
-_### EasyAPI is still in private preview phase._
+**$\color{red}{\textsf{EasyAPI is still in private preview phase.}}$**
 
 Contents:
 * [How EasyAPI works](https://github.com/veracity-engineering/EasyAPIUserDocs/wiki/Get-started-with-EasyAPI#how-easyapi-works)
