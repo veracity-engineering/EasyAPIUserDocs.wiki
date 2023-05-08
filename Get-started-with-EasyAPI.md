@@ -4,6 +4,8 @@ _### EasyAPI is still in private preview phase._
 
 Contents:
 * [How EasyAPI works](https://github.com/veracity-engineering/EasyAPIUserDocs/wiki/Get-started-with-EasyAPI#how-easyapi-works)
+* [Connect to data sources](https://github.com/veracity-engineering/EasyAPIUserDocs/wiki/Get-started-with-EasyAPI#connect-to-data-sources)
+
 
 ***
 
