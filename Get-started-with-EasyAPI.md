@@ -21,3 +21,20 @@ On the right side of the header of the screen, there is also a switch button (5)
 * when it is turned on,  you can access all projects in EasyAPI instance
 * when it is turned off, you can only access projects you have access to like normal user.
 
+## How EasyAPI works
+
+With EasyAPI, you can:
+
+1. Create data source connection, and connect to the data. Now EasyAPI does not support data transformation, so each API Endpoint can only use one data source.
+1. EasyAPI will get the metadata of the source data, you can use it to design the API in a visualized way. When using Azure SQL DB as source, you can also use advanced SQL Script mode to join multiple tables/views and transform data using SQL Query. Another interesting useful feature 'Row Level Security' is also included in the SQL Script mode.
+1. Generating the API code, you can download the OpenAPI specification and source code to you local for further improvement, using EasyAPI as a initializer of creating API project. 
+1. Generating the docker image and stored in a secured image registry
+1. Publishing the docker image of the API set to the hosting platform in a few click
+1. Manage the lifecycle for your API sets
+
+
+
+
+EasyAPI starts with data sharing Restful APIs, it simplifies the API design, creating and hosting process. You can quickly make an API online in a few minutes and grant customer access to the APIs, tremendously reduce the lead time to market for your idea, lower the barrier for data owner create value of data and decline the experiments cost.
+
+Let's get started!
