@@ -7,7 +7,7 @@ Contents:
 * [Connect to data sources](https://github.com/veracity-engineering/EasyAPIUserDocs/wiki/Get-started-with-EasyAPI#connect-to-data-sources)
 * [Create API Endpoints](https://github.com/veracity-engineering/EasyAPIUserDocs/wiki/Get-started-with-EasyAPI#create-api-endpoints)
 * [Generate Code and Docker IMage](https://github.com/veracity-engineering/EasyAPIUserDocs/wiki/Get-started-with-EasyAPI#generate-code-and-docker-image)
-* [Publish to hosting platform]()
+* [Publish to hosting platform](https://github.com/veracity-engineering/EasyAPIUserDocs/wiki/Get-started-with-EasyAPI#publish-to-hosting-platform)
 * [Integrate with API Management](https://github.com/veracity-engineering/EasyAPIUserDocs/wiki/Get-started-with-EasyAPI#integrate-with-api-management)
 
 ***
