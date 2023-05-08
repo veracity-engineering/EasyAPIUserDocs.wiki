@@ -2,6 +2,8 @@ _### Note_
 
 _### EasyAPI is still in private preview phase._
 
+[How EasyAPI works](## How EasyAPI works)
+
 ***
 
 Welcome to the getting started guide for EasyAPI. This tour shows you  how EasyAPI works, what it can do, and how to design and build simple APIs with a few clicks to unleash the power of data through modern API.
