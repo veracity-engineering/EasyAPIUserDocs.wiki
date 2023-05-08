@@ -61,3 +61,38 @@ In the new window, please enter the data source information, after the mandatory
 ![image](https://user-images.githubusercontent.com/12164432/236753041-364c4efa-5c7b-4b22-83fa-a306ec1d422d.png)
 
 When the validation is finished, click '**Save**' button to save the connection. This connection could be reused in multiple API endpoints in the project.
+
+## Create API Endpoints
+
+Go back to the **API List** (1), and click the '**New Folder**' (2) button to create a new Folder, input **Folder Name** and **Description**, and click '**Save**' button. In the new folder, click '**+**' (3) to create new API endpoint
+
+![image](https://user-images.githubusercontent.com/12164432/236753716-ea6cd386-582f-4cb0-bf0e-0b5eff9bc460.png)
+
+In the new Edit API endpoint window, the **Select Folder** box is prefilled based on the folder you choose in previous step, and then you need to enter the **API Name**, **Router**, please be noticed the Router should start with '/', and it will be part  of the final API URL. 
+
+You then need to select the data source, pick one of data source you defined in previous step in the **Select database**, in a few seconds you will see the **Table/View** contents available for select, before that, think about your use case, we provide 2 mode for designing the APIs, **Wizard Mode** and **Script Mode** (4). Wizard Mode is to deal with simple API cases, if your source data for API is only in one table/view, and not require some advanced features, we recommend you to start with this. Script Mode requires some SQL scripting skills, and it provides  you a chance to bring your complex SQL in the the API design, in addition we provide RLS feature . For this tutorial, we will start with **Wizard Mode**, and **Script Mode** will be explained in Script Mode and Row Level Security.
+
+In the **Tables/Views**, you will see all the tables or views that your user account has access to visit, choose one as source data, and click '**Next**' button.
+
+![image](https://user-images.githubusercontent.com/12164432/236754186-712e935a-1dcd-4e89-8f59-bd9e21f10b26.png)
+
+You will now see the metadata of the selected source data
+
+* **Field Name**: the column name
+* **Type**: data type of the column
+* **Request field** (1): when you select the field, you need to provide it as input parameter when you call the API, it is like 'where customerid = <input customerid>'.
+* **Is multiple** (2): it should be only selected for the fields that be chosen as requested field, this flag tells program if the input parameter should support multiple values, when it is selected, it is like 'where customerid in ( <input customerid1>, <input customerid2>...)'.
+* **Response field**(3): when you select the fields, it will be in the response data schema when you call the API.
+* **Order field**: you can define the response data's order, only apply it on the fields that selected as response fields.
+* **Alias**: you can give an alias for the response field name if you like 
+* **Description**: you can write some business description of the fields, will be visible in the Swagger.
+
+![image](https://user-images.githubusercontent.com/12164432/236754428-38443f52-712b-4b58-a73b-a8910dd9ce36.png)
+
+You can also choose if **enable the pagination** (4), if you tick the box, it will add 2 request parameter for the API, **Page Number** and **Page Size**.
+
+Click the **Preview **(5), give a try, if it works as expected, go back and click the **Save **(6) button the save the API design.
+
+![image](https://user-images.githubusercontent.com/12164432/236754542-a6a72790-5936-4548-89af-49e9d5010b14.png)
+
+Now you have created your first API endpoint!
